@@ -1,0 +1,8 @@
+[submodule "dep/BuilderSDK"]
+	path = dep/BuilderSDK
+	url = http://192.168.2.148:8082/3d-developer/builder_base_lib.git
+	branch = master
+[submodule "dep/poco"]
+	path = dep/poco
+	url = http://192.168.2.148:8082/3d-developer/poco.git
+	branch = master

@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LocalDebuggerCommandArguments>932b9c2e0250b7aa_C1  eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJhZG1pbiJ9.uPchyky8YSNmaJjxTHPIM_CnS9X8hcjzLp9H55aohag 192.168.1.179 192.168.1.26 8500 9871 6379 syz@8015 192.168.1.26 9901 0 0 1920 1040 3 0  192.168.1.26 8300  192.168.1.26 8000 1 1 192.168.1.26 9869 </LocalDebuggerCommandArguments>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+    <LocalDebuggerWorkingDirectory>$(SolutionDir)$(Platform)\$(Configuration)\</LocalDebuggerWorkingDirectory>
+    <LocalDebuggerEnvironment>$(LocalDebuggerEnvironment)</LocalDebuggerEnvironment>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='verseDebug|x64'">
+    <LocalDebuggerCommandArguments>93sdfds2_C1 eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJhZG1pbiJ9.uPchyky8YSNmaJjxTHPIM_CnS9X8hcjzLp9H55aohag 192.168.1.179 192.168.1.179 8500 9871 6379 syz@8015 192.168.1.179 9905 0 0 1920 1040 3 0  192.168.1.179 8300  192.168.1.179 8000 1 1 192.168.1.179 9869  0 0  0  0</LocalDebuggerCommandArguments>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+    <LocalDebuggerWorkingDirectory>$(SolutionDir)$(Platform)\$(Configuration)\</LocalDebuggerWorkingDirectory>
+    <LocalDebuggerEnvironment>
+    </LocalDebuggerEnvironment>
+    <LocalDebuggerCommand>F:\verserRelease_3.0\Rte2.exe</LocalDebuggerCommand>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DllDebug|x64'">
+    <LocalDebuggerCommandArguments>zhangbingzhuanyong_C1 eyJhbGciOiJIUzUxMiJ9.eyJzeXouMjAxMjAzMjgiOiJ7XCJ1c2VySWRcIjoxOH0iLCJzdWIiOiJzeXouMjAxMjAzMjgifQ.Vq3TUWpxH9aOOSvHXs5vJyxfqH4gjkTVAMHUgC_eCUSOKyISvPo5DW2pcfD4PkRVaH_gUqgEgVfebh53JmWlag 192.168.1.179 192.168.1.244 8500 7788 6379 password 192.168.1.244 9901 0 0 1920 1040 5 3 192.168.0.191 8300</LocalDebuggerCommandArguments>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+    <LocalDebuggerWorkingDirectory>$(SolutionDir)$(Platform)\$(Configuration)\</LocalDebuggerWorkingDirectory>
+    <LocalDebuggerEnvironment>D:\Workspace\platform-pass-builder-lib\syz\osg\bin
+D:\Workspace\platform-pass-builder-lib\syz\osgearth\bin
+$(LocalDebuggerEnvironment)</LocalDebuggerEnvironment>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LocalDebuggerCommandArguments>93sdfds2_C1 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhZG1pbiJ9.F92ymtYV9A0RyC5dpd8j7F-yWnc-f6cpCtl9Dqu2StQ 192.168.1.179 192.168.1.179 8500 9871 7379 syz@8015 192.168.1.179 9905 0 0 1920 1040 3 0 192.168.0.204 8300 192.168.1.179 8000 1 1 192.168.1.179 9869 1</LocalDebuggerCommandArguments>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+    <LocalDebuggerWorkingDirectory>$(SolutionDir)$(Platform)\$(Configuration)\</LocalDebuggerWorkingDirectory>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='verseRelease|x64'">
+    <LocalDebuggerCommandArguments>93sdfds2_C1 eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJhZG1pbiJ9.uPchyky8YSNmaJjxTHPIM_CnS9X8hcjzLp9H55aohag 192.168.1.179 192.168.1.179 8500 9871 7379 syz@8015 192.168.1.179 9905 0 0 1920 1040 3 0  192.168.1.179 8300  192.168.1.179 8000 1 1 192.168.1.179 9869  1</LocalDebuggerCommandArguments>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+    <LocalDebuggerWorkingDirectory>F:\1\win-unpacked\Services\Application-RTE2PLUS</LocalDebuggerWorkingDirectory>
+    <LocalDebuggerCommand>$(TargetPath)</LocalDebuggerCommand>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='verserRelease_3.0|x64'">
+    <LocalDebuggerCommandArguments>93sdfds2_C1 eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJhZG1pbiJ9.uPchyky8YSNmaJjxTHPIM_CnS9X8hcjzLp9H55aohag 192.168.1.179 192.168.1.179 8500 9871 6379 syz@8015 192.168.1.179 9905 0 0 1920 1040 3 0  192.168.1.179 8300  192.168.1.179 8000 1 1 192.168.1.179 9869  0 0  0  0</LocalDebuggerCommandArguments>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+    <LocalDebuggerWorkingDirectory>$(SolutionDir)$(Platform)\$(Configuration)\</LocalDebuggerWorkingDirectory>
+    <LocalDebuggerCommand>$(TargetPath)</LocalDebuggerCommand>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DllRelease|x64'">
+    <LocalDebuggerCommandArguments>zhangbingzhuanyong_C1 eyJhbGciOiJIUzUxMiJ9.eyJzeXouMjAxMjAzMjgiOiJ7XCJ1c2VySWRcIjoxOH0iLCJzdWIiOiJzeXouMjAxMjAzMjgifQ.Vq3TUWpxH9aOOSvHXs5vJyxfqH4gjkTVAMHUgC_eCUSOKyISvPo5DW2pcfD4PkRVaH_gUqgEgVfebh53JmWlag 192.168.1.179 192.168.1.244 8500 7788 6379 password 192.168.1.244 9901 0 0 1920 1040 5 3 192.168.0.191 8300</LocalDebuggerCommandArguments>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+    <LocalDebuggerWorkingDirectory>$(SolutionDir)$(Platform)\$(Configuration)\</LocalDebuggerWorkingDirectory>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='verseDllRelease|x64'">
+    <LocalDebuggerCommandArguments>93sdfds2_C1 eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJhZG1pbiJ9.uPchyky8YSNmaJjxTHPIM_CnS9X8hcjzLp9H55aohag 192.168.1.179 192.168.1.179 8500 9871 6379 syz@8015 192.168.1.179 9905 0 0 1920 1080 3 0  192.168.1.179 8300  192.168.1.179 8000 1 1 192.168.1.179 9869  0 0  0  0</LocalDebuggerCommandArguments>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+    <LocalDebuggerWorkingDirectory>$(SolutionDir)$(Platform)\$(Configuration)\</LocalDebuggerWorkingDirectory>
+  </PropertyGroup>
+</Project>

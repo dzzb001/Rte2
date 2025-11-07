@@ -1,0 +1,268 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="GlobalSetting">
+      <UniqueIdentifier>{b80cbd73-45f0-4543-99dc-76b0b22ca86c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Rte2.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CRteApp.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CWebServer.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="cJSON.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Config.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="MarkupSTL.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CResourceDataManager.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CSceneList.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CTreeItem.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="GlobalResource.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CRteRedis.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CTagsManager.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="RteBase.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CTreeDatabase.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CDongle.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CallbackManager.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="GlobalSetting\CAdvancedSetting.cpp">
+      <Filter>GlobalSetting</Filter>
+    </ClCompile>
+    <ClCompile Include="GlobalSetting\CDataPannelGlobalSetting.cpp">
+      <Filter>GlobalSetting</Filter>
+    </ClCompile>
+    <ClCompile Include="GlobalSetting\CGlobalSetting.cpp">
+      <Filter>GlobalSetting</Filter>
+    </ClCompile>
+    <ClCompile Include="GlobalSetting\CMainViewpoint.cpp">
+      <Filter>GlobalSetting</Filter>
+    </ClCompile>
+    <ClCompile Include="GlobalSetting\CProjectEffect.cpp">
+      <Filter>GlobalSetting</Filter>
+    </ClCompile>
+    <ClCompile Include="GlobalSetting\CProjectModel.cpp">
+      <Filter>GlobalSetting</Filter>
+    </ClCompile>
+    <ClCompile Include="GlobalSetting\CProjectPOI.cpp">
+      <Filter>GlobalSetting</Filter>
+    </ClCompile>
+    <ClCompile Include="GlobalSetting\CProjectSimplePOI.cpp">
+      <Filter>GlobalSetting</Filter>
+    </ClCompile>
+    <ClCompile Include="GlobalSetting\CProjectVegetation.cpp">
+      <Filter>GlobalSetting</Filter>
+    </ClCompile>
+    <ClCompile Include="GlobalSetting\CProjectVehicleSimulation.cpp">
+      <Filter>GlobalSetting</Filter>
+    </ClCompile>
+    <ClCompile Include="GlobalSetting\CProjectWeather.cpp">
+      <Filter>GlobalSetting</Filter>
+    </ClCompile>
+    <ClCompile Include="CBusinessAttributesManager.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="GlobalSetting\CProjectAreaContour.cpp">
+      <Filter>GlobalSetting</Filter>
+    </ClCompile>
+    <ClCompile Include="GlobalSetting\CProjectPathBrowsing.cpp">
+      <Filter>GlobalSetting</Filter>
+    </ClCompile>
+    <ClCompile Include="GlobalSetting\common.cpp">
+      <Filter>GlobalSetting</Filter>
+    </ClCompile>
+    <ClCompile Include="dllMain.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CRte2Interface.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CRteForInterface.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CMyHotHey.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CMyCond.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="GlobalSetting\CProjectDataPannel.cpp">
+      <Filter>GlobalSetting</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CRteApp.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CWebServer.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="cJSON.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Config.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="MarkupSTL.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CResourceDataManager.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalResource.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CJsonBase.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CSceneList.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CTreeItem.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CRteRedis.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CTagsManager.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="RteBase.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CTreeDatabase.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="jiami\cdongle_auth_mgr.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CDongle.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CallbackManager.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalSetting\CAdvancedSetting.h">
+      <Filter>GlobalSetting</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalSetting\CDataPannelGlobalSetting.h">
+      <Filter>GlobalSetting</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalSetting\CGlobalSetting.h">
+      <Filter>GlobalSetting</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalSetting\CMainViewpoint.h">
+      <Filter>GlobalSetting</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalSetting\common.h">
+      <Filter>GlobalSetting</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalSetting\CProjectEffect.h">
+      <Filter>GlobalSetting</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalSetting\CProjectModel.h">
+      <Filter>GlobalSetting</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalSetting\CProjectPOI.h">
+      <Filter>GlobalSetting</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalSetting\CProjectSimplePOI.h">
+      <Filter>GlobalSetting</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalSetting\CProjectVegetation.h">
+      <Filter>GlobalSetting</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalSetting\CProjectVehicleSimulation.h">
+      <Filter>GlobalSetting</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalSetting\CProjectWeather.h">
+      <Filter>GlobalSetting</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalSetting\data.h">
+      <Filter>GlobalSetting</Filter>
+    </ClInclude>
+    <ClInclude Include="CBusinessAttributesManager.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalSetting\CProjectAreaContour.h">
+      <Filter>GlobalSetting</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalSetting\CProjectPathBrowsing.h">
+      <Filter>GlobalSetting</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalSetting\IGlobalSetting.h">
+      <Filter>GlobalSetting</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalSetting\IProjectTemplate.h">
+      <Filter>GlobalSetting</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CRte2Interface.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CRteForInterface.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CMyHotHey.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CMyCond.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalSetting\CProjectDataPannel.h">
+      <Filter>GlobalSetting</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Rte2.rc">
+      <Filter>资源文件</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="rte.ico">
+      <Filter>资源文件</Filter>
+    </Image>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,16 @@
+1、 运行镜像命令
+docker run -it --rm --gpus all --network=host -v F:\work\国产化\work:/workspace/depend_plus -v F:\work\Rte2\Rte2:/workspace/rte2 -w /workspace rte_dev_ubuntu20.04:v2 /bin/bash
+
+docker run -it --rm --gpus all --network=host -v F:\work\国产化\work:/workspace/depend_plus -v F:\work\国产化\work\3thd:/workspace/3thd -v F:\work\Rte2\Rte2:/workspace/rte2 -v F:\work\cloud_syz\cloud_render-new\cloud_render:/workspace/cloud_render -w /workspace rte_dev_ubuntu20.04:v2 /bin/bash
+
+2、cmake 命令
+cmake .. -DOSG_PATH=/workspace/depend_plus/paas_sdk_depands/paaslib -DCMAKE_BUILD_INCLUDE_DIR=/workspace/depend_plus/paas_sdk_depands/BuilderSDK3.0/Release -DSYZ_SDK_VERSION=BuilderSDK3.0 -DPOCO_PATH=/workspace/depend_plus/ubuntu20.04/3thd/poco_install
+
+3、cloud_render
+cmake .. -DCUDA_CODEC_11_X=1 -DPOCO_PATH=/workspace/depend_plus/ubuntu20.04/3thd/poco_install
+cmake .. -DPOCO_PATH=/workspace/depend_plus/ubuntu20.04/3thd/poco_install
+
+
+3、运行云渲染注意事项。
+  1》注意cuda驱动支持的最低cuda运行库版本。
+  2》编码版本也要适配。

@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.5)
+cmake_minimum_required(VERSION 3.10)
 
 project(Rte2)
 
@@ -19,7 +19,6 @@ if(NOT DEFINED POCO_PATH)
 	message(FATAL_ERROR "POCO_PATH is not defined. Please pass -DSYZ_SDK_VERSION= sdk branch name.")
 endif()
 
-#set(CMAKE_CXX_FLAGS         "-std=c++17")
 SET(CMAKE_OSG_DIR ${OSG_PATH})
 SET(CMAKE_CURRENT_DIR ../)
 SET(CMAKE_CURRENT_SOURCE_DIR ./Rte2)
@@ -31,6 +30,30 @@ file(GLOB SOURCES "Rte2/*.cpp" "Rte2/*.h")  # 匹配指定目录下的所有 .cp
 
 # 设置特定构建类型的编译器选项和预处理器定义
 if(WIN32)
+
+	#动态生成版本信息
+	# 设置版本变量（可以从命令行覆盖）
+	set(VERSION_MAJOR 5 CACHE STRING "Major version")
+	set(VERSION_MINOR 2 CACHE STRING "Minor version") 
+	set(VERSION_PATCH 4 CACHE STRING "Patch version")
+	set(VERSION_BUILD 68 CACHE STRING "Build number")
+
+	# 生成版本字符串
+	set(VERSION_STRING "${VERSION_MAJOR}.${VERSION_MINOR}.${VERSION_PATCH}.${VERSION_BUILD}")
+
+	# 生成 version.h 文件
+	configure_file(
+		${CMAKE_CURRENT_SOURCE_DIR}/version.h.in
+		${CMAKE_CURRENT_BINARY_DIR}/version.h
+	)
+
+	# 生成 Rte2.rc 文件
+	configure_file(
+		${CMAKE_CURRENT_SOURCE_DIR}/Rte2.rc.in
+		${CMAKE_CURRENT_BINARY_DIR}/Rte2.rc
+		@ONLY
+	)
+	#end 版本信息
 
 	# 添加自定义的构建配置
 	set(CMAKE_CONFIGURATION_TYPES "Debug;Release;DllRelease;")
@@ -55,29 +78,41 @@ if(WIN32)
 	
 	if(CMAKE_BUILD_TYPE STREQUAL "Debug")
 		# 设置 Debug 构建类型的编译器选项和预处理器定义
-		add_executable(Rte2 ${SOURCES} Rte2/Rte2.rc)
+		add_executable(Rte2 ${SOURCES} ${CMAKE_CURRENT_BINARY_DIR}/Rte2.rc)
 		# 如果需要包含头文件目录，可以使用类似下面的方式
-        target_include_directories(Rte2 PUBLIC ${CMAKE_CURRENT_SOURCE_DIR} ${CMAKE_CURRENT_SOURCE_DIR}/jiami ${POCO_PATH}/include ${CMAKE_BUILD_INCLUDE_DIR}/${SYZ_SDK_VERSION}/BuilderSDK/include ./hiredis/include 
+        target_include_directories(Rte2 PUBLIC ${CMAKE_CURRENT_SOURCE_DIR} 
+		${CMAKE_CURRENT_SOURCE_DIR}/jiami 
+		${POCO_PATH}/include ${CMAKE_BUILD_INCLUDE_DIR}/${SYZ_SDK_VERSION}/BuilderSDK/include 
+		./hiredis/include 
         ${CMAKE_OSG_DIR}/osg/include
         ${CMAKE_OSG_DIR}/osgearth/include
 		${CMAKE_OSG_DIR}/datacore/include
+		${CMAKE_CURRENT_BINARY_DIR}
         )
 		target_compile_definitions(Rte2 PRIVATE _CONSOLE ENABLE_OSG_HEADERS)
 	elseif(CMAKE_BUILD_TYPE STREQUAL "Release")
 		# 设置 verseRelease 构建类型的编译器选项和预处理器定义
-		add_executable(Rte2 ${SOURCES} ${GLOBSetting_SOURCES} Rte2/Rte2.rc)
+		add_executable(Rte2 ${SOURCES} ${GLOBSetting_SOURCES} ${CMAKE_CURRENT_BINARY_DIR}/Rte2.rc)
 		# 如果需要包含头文件目录，可以使用类似下面的方式
-        target_include_directories(Rte2 PUBLIC ${CMAKE_CURRENT_SOURCE_DIR} ${CMAKE_CURRENT_SOURCE_DIR}/jiami ${POCO_PATH}/include ${CMAKE_BUILD_INCLUDE_DIR}/${SYZ_SDK_VERSION}/BuilderSDK/include ./hiredis/include 
+        target_include_directories(Rte2 PUBLIC ${CMAKE_CURRENT_SOURCE_DIR} 
+		${CMAKE_CURRENT_SOURCE_DIR}/jiami 
+		${POCO_PATH}/include 
+		${CMAKE_BUILD_INCLUDE_DIR}/${SYZ_SDK_VERSION}/BuilderSDK/include 
+		./hiredis/include 
         ${CMAKE_OSG_DIR}/osg/include
         ${CMAKE_OSG_DIR}/osgearth/include
 		${CMAKE_OSG_DIR}/datacore/include
+		${CMAKE_CURRENT_BINARY_DIR}
         )
 		target_compile_definitions(Rte2 PRIVATE _CONSOLE ENABLE_OSG_HEADERS BUILD_SDK_VERSE)
 	elseif(CMAKE_BUILD_TYPE STREQUAL "DllRelease")
 		# 设置 verseDllRelease 构建类型的编译器选项和预处理器定义
 		add_library(Rte2 SHARED ${SOURCES} ${GLOBSetting_SOURCES})
 		# 如果需要包含头文件目录，可以使用类似下面的方式
-        target_include_directories(Rte2 PUBLIC ${CMAKE_CURRENT_SOURCE_DIR} ${CMAKE_CURRENT_SOURCE_DIR}/jiami ${POCO_PATH}/include ${CMAKE_BUILD_INCLUDE_DIR}/${SYZ_SDK_VERSION}/BuilderSDK/include ./hiredis/include 
+        target_include_directories(Rte2 PUBLIC ${CMAKE_CURRENT_SOURCE_DIR} 
+		${CMAKE_CURRENT_SOURCE_DIR}/jiami 
+		${POCO_PATH}/include ${CMAKE_BUILD_INCLUDE_DIR}/${SYZ_SDK_VERSION}/BuilderSDK/include 
+		./hiredis/include 
         ${CMAKE_OSG_DIR}/osg/include
         ${CMAKE_OSG_DIR}/osgearth/include
 		${CMAKE_OSG_DIR}/datacore/include
